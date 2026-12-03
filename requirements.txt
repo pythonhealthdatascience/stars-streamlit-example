@@ -4,5 +4,5 @@ pandas==2.3.3
 plotly>6
 scipy==1.17.0
 simpy==4.1.1
-streamlit==1.54.0
-treat-sim==3.0.0
+streamlit==1.68.0
+treat-sim==4.0.0

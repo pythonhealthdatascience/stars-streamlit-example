@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Consistent identifier (represents all versions, resolves to latest): [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10055168.svg)](https://doi.org/10.5281/zenodo.10055168)
 
+## v6.0.0
+
+Updates to `treat-sim` DES model and `streamlit`
+
+### Changed
+
+* `requirements.txt` updated versions of `streamlit=1.68.0` and `treat-sim=4.0.0` 
+
 ## v5.0.0
 
 Environment upgrades and minor patches
